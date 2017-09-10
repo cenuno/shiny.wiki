@@ -1,5 +1,3 @@
-**************
-
 **Created by:** Cristian E. Nuno
 
 **Professional Portfolio:** [Urban Data Science](https://cenuno.github.io/)
